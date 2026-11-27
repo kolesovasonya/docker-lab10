@@ -14,4 +14,5 @@ USER www
 
 ENTRYPOINT [ "python3" ]
 
-CMD [ "app1.py" ]
+# В этом образе находится app2.py; попытка запустить app1.py завершалась ошибкой.
+CMD [ "app2.py" ]
